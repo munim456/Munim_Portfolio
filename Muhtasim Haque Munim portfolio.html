@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhtasim Haque Munim portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio website for a computer science student seeking software and web developer roles. Visitors can try live mini demos of the projects: a B2B marketplace match-score calculator and a streaming ECG monitor with a leads-off switch, plus a medical practice website and a voice-controlled delivery robot. It also has a typing headline, an at-a-glance bento grid, an interactive terminal that answers commands like help and projects, a Ctrl+K command menu, a playable delivery robot that responds to Bangla command buttons, and a skills explorer that highlights the tools used in each project. Dark charcoal design with coral heartbeat accents, an animated ECG line in the hero, a skills section, experience timeline and contact links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1317;--bg2:#151a20;--card:#1b2229;--card2:#222b34;--line:#2c3742;--ink:#f1f4f6;--mute:#9eabb6;--coral:#ff5a4e;--teal:#7cc6b8;--sand:#f3d9a4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--mute);font-size:17px;max-width:60ch;margin:14px 0 0}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.spot{position:relative}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),#ff5a4ecc,#f3d9a455 35%,transparent 65%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:0;transition:opacity .25s}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(500px circle at var(--x,50%) var(--y,50%),#ff5a4e10,transparent 60%);opacity:0;transition:opacity .25s}
+.spot:hover::before,.spot:hover::after{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:rgba(15,19,23,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--coral);display:grid;place-items:center;font-style:normal;color:#1a0c0a;font-size:15px}
+nav .links{display:flex;gap:2px}
+nav .links a{color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:500;font-size:15px}
+nav .links a:hover{color:var(--ink);background:var(--card)}
+nav .hire{background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;padding:10px 16px;border-radius:10px;white-space:nowrap}
+nav .right{display:flex;gap:10px;align-items:center}
+.kbtn{font:inherit;font-size:14px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px;display:flex;align-items:center;gap:10px;cursor:pointer}
+.kbtn kbd{font-family:"JetBrains Mono",monospace;font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 6px;color:var(--ink)}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--coral);transform-origin:0 50%;transform:scaleX(0)}
+@media(max-width:760px){nav .links{display:none}.kbtn span{display:none}}
+</style>
+<nav><div class="in"><a class="logo" href="#top"><i>MM</i>Munim</a><div class="links"><a href="#work">Work</a><a href="#glance">About</a><a href="#skills">Skills</a><a href="#terminal">Terminal</a></div><div class="right"><button class="kbtn" id="kb" type="button" aria-label="Open command menu"><span>Jump to</span><kbd>⌘K</kbd></button><a class="hire" href="#contact">Hire me</a></div></div><div class="prog" id="prog"></div></nav>
+
+<style>
+.hero{position:relative;padding-top:clamp(40px,6vw,88px);padding-bottom:0;background:radial-gradient(90% 70% at 80% 20%,#2a1d22 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,#14262a 0%,transparent 60%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;color:var(--mute)}
+.status b{width:10px;height:10px;border-radius:50%;background:#53d18a;box-shadow:0 0 0 0 #53d18a88;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px #53d18a00}100%{box-shadow:0 0 0 0 #53d18a00}}
+.hero h1{font-size:clamp(44px,7.4vw,88px);font-weight:800;letter-spacing:-.035em;margin:22px 0 0}
+.hero h1 span{display:block;color:var(--mute);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero h1 em::after{content:"";display:inline-block;width:.08em;height:.85em;background:var(--coral);margin-left:.06em;vertical-align:-.08em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.aur{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;width:60vmax;height:60vmax;opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.aur i:nth-child(1){background:radial-gradient(circle,#ff5a4e40,transparent 62%);left:45%;top:-35%}
+.aur i:nth-child(2){background:radial-gradient(circle,#7cc6b830,transparent 62%);left:-25%;top:20%;animation-duration:28s}
+.aur i:nth-child(3){background:radial-gradient(circle,#c9a9ff26,transparent 62%);left:30%;top:35%;animation-duration:34s}
+@keyframes drift{to{transform:translate(-8vw,6vh) scale(1.15)}}
+.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),#ff5a4e1f,transparent 70%)}
+.hero .wrap{position:relative}
+.win{transition:translate .25s ease-out}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--coral);color:#1a0c0a}
+.btn.s{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.stack{position:relative;height:440px}
+.win{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px -20px #000c;padding:16px}
+.win small{color:var(--mute);font-size:13px;display:block}
+.w1{left:0;top:10px;width:64%;rotate:-3deg;animation:bob 7s ease-in-out infinite}
+.w2{right:0;top:120px;width:60%;rotate:2.5deg;z-index:2;animation:bob 8s ease-in-out -2s infinite}
+.w3{left:10%;bottom:0;width:56%;rotate:-1deg;z-index:3;animation:bob 6.5s ease-in-out -4s infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.ring{display:flex;align-items:center;gap:14px;margin-top:10px}
+.ring svg{width:74px;height:74px;flex:none}
+.ring b{font-family:Sora;font-size:16px;display:block}
+.pill{display:inline-block;background:#53d18a22;color:#7be3a8;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-top:4px}
+.mini-ecg{display:block;width:100%;height:70px;margin-top:8px}
+.bpm{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px}
+.bpm b{font-family:Sora;font-size:28px;color:var(--coral)}
+.term{font-size:13px;line-height:1.7;color:var(--teal);margin-top:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+.term span{color:var(--mute)}
+.pulse{display:block;width:100%;height:120px;margin-top:clamp(28px,5vw,56px)}
+.pulse path{fill:none;stroke:var(--coral);stroke-width:2.5;stroke-linejoin:round;stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 5s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stack{height:420px;max-width:560px;width:100%;margin:0 auto}}
+@media(max-width:480px){.stack{height:500px}.w1{width:86%}.w2{width:80%;top:185px}.w3{width:84%;left:4%}}
+</style>
+<header class="band hero" id="top">
+  <div class="aur" aria-hidden="true"><i></i><i></i><i></i></div><div class="glow" id="glow"></div>
+  <div class="wrap">
+    <div>
+      <div class="status"><b></b>Open to entry-level developer roles</div>
+      <h1>Muhtasim Haque Munim<span>builds <em id="rot">web apps.</em></span></h1>
+      <p class="lead">CSE student at Independent University, Bangladesh, with an MIS minor. I ship full websites, React + TypeScript apps and IoT devices, from a B2B marketplace for Bangladesh's garment industry to an ECG monitor that streams to the cloud.</p>
+      <div class="cta"><a class="btn p" href="#work">View my work →</a><a class="btn s" href="https://github.com/munim456">GitHub</a><a class="btn s" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="win w1">
+        <small>PolyMatch Connect · Match feed</small>
+        <div class="ring">
+          <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#2c3742" stroke-width="8"/><circle cx="40" cy="40" r="32" fill="none" stroke="#f3d9a4" stroke-width="8" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="26" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" fill="#f1f4f6" font-family="Sora" font-weight="800" font-size="18">87%</text></svg>
+          <div><b>Dhaka Poly Industries</b><small>HDPE woven sacks · 3-day delivery</small><span class="pill">✓ Verified</span></div>
+        </div>
+      </div>
+      <div class="win w2">
+        <small>IoT ECG machine · live</small>
+        <svg class="mini-ecg" viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M0 40h40l6-6 6 6h14l5 14 9-48 8 52 6-18h20l8-10 10 10h36l6-6 6 6h14l5 14 9-48 8 52 6-18h20l8-10 10 10h30" fill="none" stroke="#ff5a4e" stroke-width="2.2"/></svg>
+        <div class="bpm"><small>AD8232 → ESP32 → MQTT</small><b>♥</b></div>
+      </div>
+      <div class="win w3">
+        <small>delivery_robot.ino</small>
+        <div class="term mono"><span>// Bangla voice command</span>
+heard: "সামনে চলো"
+→ motors forward</div>
+      </div>
+    </div>
+  </div>
+  <svg class="pulse" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70H180l14-14 14 14h40l10 26 16-86 14 94 10-34h50l16-18 18 18H560l14-14 14 14h40l10 26 16-86 14 94 10-34h50l16-18 18 18H940l14-14 14 14h40l10 26 16-86 14 94 10-34h50l16-18 18 18h40"/></svg>
+</header>
+
+<style>
+.marq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:16px 0}
+.marq div{display:flex;gap:44px;width:max-content;animation:slide 38s linear infinite}
+.marq span{font-family:Sora;font-weight:700;font-size:18px;color:var(--mute);white-space:nowrap}
+.marq span::before{content:"◆";color:var(--coral);margin-right:14px;font-size:12px;vertical-align:3px}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-label="Technologies I use"><div id="marq"></div></div>
+
+<style>
+.work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3.5vw,44px);margin-bottom:28px}
+.case.flip>div:first-child{order:2}
+.tagl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mute);font-size:14px}
+.tagl b{color:var(--coral);font-weight:600}
+.case h3{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.02em;margin:12px 0}
+.case p{color:var(--mute);margin:0 0 16px}
+.case ul{margin:0 0 18px;padding-left:20px}
+.case li{margin-bottom:8px}
+.case li::marker{color:var(--coral)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px 12px;font-size:14px;font-weight:500}
+.links2{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;font-weight:600}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2.5vw,26px)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.dh b{font-family:Sora;font-size:15px}
+.dh small{color:var(--mute);font-size:13px}
+.try{background:var(--coral);color:#1a0c0a;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+@media(max-width:900px){.case{grid-template-columns:1fr}.case.flip>div:first-child{order:0}}
+</style>
+<section class="band work" id="work"><div class="wrap">
+  <div class="head"><div><h2>Selected work</h2><p class="lead">Real projects, with a small working demo beside each one. Try them.</p></div></div>
+
+  <style>
+  .mx{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center}
+  .mx svg{width:150px;height:150px}
+  .sup b{font-family:Sora;font-size:17px;display:block}
+  .sup small{color:var(--mute);display:block;margin-bottom:12px}
+  .ctl{display:grid;gap:14px;margin-top:18px}
+  .ctl label{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+  .ctl label output{color:var(--ink);font-weight:600}
+  input[type=range]{width:100%;accent-color:var(--sand);height:28px}
+  .tog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);min-height:44px;cursor:pointer}
+  .tog input{width:20px;height:20px;accent-color:var(--sand)}
+  .bars{display:grid;gap:8px;margin-top:6px}
+  .bar{display:grid;grid-template-columns:96px minmax(0,1fr) 38px;gap:10px;align-items:center;font-size:13px;color:var(--mute)}
+  .bar i{display:block;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+  .bar i s{display:block;height:100%;background:var(--sand);transition:width .25s}
+  .bar em{font-style:normal;color:var(--ink);text-align:right}
+  @media(max-width:480px){.mx{grid-template-columns:1fr;justify-items:center;text-align:center}}
+  </style>
+  <article class="case">
+    <div>
+      <div class="tagl"><b>Featured</b>· Web app · React + TypeScript</div>
+      <h3>PolyMatch Connect</h3>
+      <p>A real-time B2B marketplace connecting Bangladesh's spinning mills and packaging manufacturers with RMG garment exporters, digitally and without phone calls.</p>
+      <ul>
+        <li>Separate flows for buyers, suppliers and admins, with protected routes and an admin login gate.</li>
+        <li>Matching algorithm ranks supplier listings against a buyer's requirement: price fit 50 %, delivery speed 30 %, verified status 20 %.</li>
+        <li>Admin dashboard to review suppliers' trade-licence documents, so only verified suppliers get the badge.</li>
+        <li>Fully bilingual: the whole interface switches between English and Bangla.</li>
+      </ul>
+      <div class="chips"><span class="chip">React 18</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">Radix UI</span><span class="chip">React Router</span></div>
+      <div class="links2"><a href="https://github.com/munim456/PolyConnect">View code on GitHub →</a></div>
+    </div>
+    <div class="demo">
+      <div class="dh"><div><b>Match score, live</b><br><small>The project's real scoring formula</small></div><span class="try">Try it</span></div>
+      <div class="mx">
+        <svg viewBox="0 0 160 160" aria-label="Match score"><circle cx="80" cy="80" r="64" fill="none" stroke="#2c3742" stroke-width="14"/><circle id="arc" cx="80" cy="80" r="64" fill="none" stroke="#f3d9a4" stroke-width="14" stroke-linecap="round" stroke-dasharray="402" stroke-dashoffset="402" transform="rotate(-90 80 80)" style="transition:stroke-dashoffset .3s,stroke .3s"/><text id="sc" x="80" y="88" text-anchor="middle" fill="#f1f4f6" font-family="Sora" font-weight="800" font-size="34">0%</text><text x="80" y="110" text-anchor="middle" fill="#9eabb6" font-family="Inter" font-size="12">match</text></svg>
+        <div class="sup"><b>Dhaka Poly Industries Ltd.</b><small>HDPE woven sacks · ৳198/kg · 3-day delivery · Savar</small>
+          <div class="bars" id="bars"></div>
+        </div>
+      </div>
+      <div class="ctl">
+        <div><label for="tp">Buyer's target price <output id="tpo"></output></label><input id="tp" type="range" min="120" max="240" value="185"></div>
+        <div><label for="dl">Buyer's deadline <output id="dlo"></output></label><input id="dl" type="range" min="1" max="7" value="2"></div>
+        <label class="tog" for="vf"><input id="vf" type="checkbox" checked>Supplier is verified</label>
+      </div>
+    </div>
+  </article>
+
+  <style>
+  .mon{background:#0b0f12;border:1px solid var(--line);border-radius:16px;padding:14px;position:relative}
+  .mon canvas{display:block;width:100%;height:170px}
+  .mtop{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);margin-bottom:8px}
+  .live{display:inline-flex;align-items:center;gap:8px;color:#7be3a8;font-weight:600}
+  .live::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+  .mon.off .live{color:var(--coral)}
+  .warn{position:absolute;inset:auto 0 50% 0;text-align:center;font-family:Sora;font-weight:700;color:var(--coral);opacity:0;transition:opacity .2s}
+  .mon.off .warn{opacity:1}
+  .pay{margin-top:12px;background:#0b0f12;border-radius:12px;padding:12px 14px;font-size:13px;color:var(--teal);overflow-x:auto;white-space:nowrap}
+  .pay span{color:var(--mute)}
+  .sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .sw button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer}
+  .sw button[aria-pressed=true]{background:var(--coral);color:#1a0c0a;border-color:var(--coral)}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;font-size:14px}
+  .flow span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-weight:600}
+  .flow i{color:var(--coral);font-style:normal}
+  </style>
+  <article class="case flip">
+    <div>
+      <div class="tagl"><b>IoT</b>· Embedded · Health tech</div>
+      <h3>IoT ECG machine</h3>
+      <p>A low-cost ECG monitor that reads the heart's electrical signal and streams it over Wi-Fi to a cloud dashboard, so readings can be watched remotely.</p>
+      <div class="flow"><span>AD8232 sensor</span><i>→</i><span>ESP32</span><i>→</i><span>Wi-Fi + MQTT</span><i>→</i><span>Ubidots dashboard</span></div>
+      <ul>
+        <li>Programmed the ESP32 to sample the AD8232's analog output (12-bit, 0–4095) and publish each reading as JSON over MQTT.</li>
+        <li>Leads-off detection: if an electrode pad comes loose, the device sends 0 and warns "Leads off!" instead of a false signal.</li>
+        <li>Automatic Wi-Fi and MQTT reconnection keeps the stream running.</li>
+      </ul>
+      <div class="chips"><span class="chip">ESP32</span><span class="chip">Arduino C++</span><span class="chip">AD8232</span><span class="chip">MQTT</span><span class="chip">Ubidots IoT</span></div>
+      <div class="links2"><a href="https://github.com/munim456/ECG_Machine">View code on GitHub →</a></div>
+    </div>
+    <div class="demo">
+      <div class="dh"><div><b>Device simulation</b><br><small>Mirrors how the firmware behaves</small></div><span class="try">Try it</span></div>
+      <div class="mon" id="mon">
+        <div class="mtop"><span class="live" id="lv">Streaming</span><span class="mono">device: iot_ecg_machine</span></div>
+        <canvas id="ecg" aria-label="Simulated ECG waveform"></canvas>
+        <div class="warn">Leads off!</div>
+      </div>
+      <div class="pay mono"><span>publish →</span> <span id="py"></span></div>
+      <div class="sw"><button id="lo" type="button" aria-pressed="false">Detach electrode</button><button id="ps" type="button" aria-pressed="false">Pause</button></div>
+    </div>
+  </article>
+
+  <style>
+  .twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+  .twin .case{display:block;margin:0}
+  .shot{border-radius:18px;overflow:hidden;margin-bottom:24px;border:1px solid var(--line)}
+  .shot svg{display:block;width:100%;height:auto}
+  .rb{background:linear-gradient(180deg,#1d2a30,#151d22);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:24px}
+  .rsky{height:44px;display:flex;justify-content:center}
+  .bub{background:var(--ink);color:#0f1317;font-family:Sora;font-weight:700;border-radius:14px;padding:8px 14px;font-size:15px;height:max-content;transition:transform .2s}
+  .bub.pop{transform:scale(1.08)}
+  .road{position:relative;height:120px;border-bottom:3px dashed #33454c;margin-top:6px}
+  .house{position:absolute;right:0;bottom:0;width:76px;text-align:center}
+  .house svg{width:76px;height:76px;display:block}
+  .house b{position:absolute;left:50%;top:-22px;translate:-50% 0;font-size:13px;color:#7be3a8;white-space:nowrap}
+  .bot{position:absolute;left:0;bottom:-2px;width:96px;transition:left .9s cubic-bezier(.5,0,.3,1)}
+  .bot svg{display:block;width:96px;height:auto}
+  .bot .wh{transform-box:fill-box;transform-origin:center}
+  .bot.go .wh{animation:spin .5s linear infinite}
+  .bot.back .wh{animation:spin .5s linear infinite reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .bot.done .pk{opacity:0;transition:opacity .4s}
+  .vc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .vc button{font:600 15px Sora,sans-serif;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:8px}
+  .vc button small{font:500 12px Inter,sans-serif;color:var(--mute)}
+  .vc button:hover{border-color:var(--teal)}
+  .rb .note{display:block;margin-top:10px;color:var(--mute);font-size:13px}
+  @media(max-width:900px){.twin{grid-template-columns:1fr}}
+  </style>
+  <div class="twin">
+    <article class="case">
+      <div class="shot"><svg viewBox="0 0 520 260" aria-hidden="true"><rect width="520" height="260" fill="#e9f1f4"/><rect width="520" height="34" fill="#cfdde3"/><circle cx="20" cy="17" r="5" fill="#ff5a4e"/><circle cx="36" cy="17" r="5" fill="#f3d9a4"/><circle cx="52" cy="17" r="5" fill="#7cc6b8"/><rect x="80" y="10" width="200" height="14" rx="7" fill="#e9f1f4"/><text x="92" y="21" font-family="Inter" font-size="10" fill="#5b6b75">cgmp.com.au</text><rect x="28" y="52" width="70" height="10" rx="3" fill="#1f5560"/><g fill="#9fb3bb"><rect x="330" y="54" width="34" height="7" rx="3"/><rect x="372" y="54" width="34" height="7" rx="3"/><rect x="414" y="54" width="34" height="7" rx="3"/></g><rect x="456" y="48" width="46" height="18" rx="6" fill="#ff5a4e"/><rect x="28" y="92" width="190" height="18" rx="4" fill="#12343b"/><rect x="28" y="116" width="150" height="18" rx="4" fill="#12343b"/><rect x="28" y="146" width="170" height="8" rx="4" fill="#8aa0a8"/><rect x="28" y="160" width="140" height="8" rx="4" fill="#8aa0a8"/><rect x="28" y="182" width="96" height="28" rx="8" fill="#1f5560"/><rect x="132" y="182" width="80" height="28" rx="8" fill="none" stroke="#1f5560" stroke-width="2"/><rect x="262" y="84" width="230" height="140" rx="16" fill="#cfe3e6"/><path d="M377 118v52M351 144h52" stroke="#ff5a4e" stroke-width="16" stroke-linecap="round"/><rect x="292" y="196" width="80" height="44" rx="10" fill="#fff"/><rect x="302" y="208" width="40" height="7" rx="3" fill="#1f5560"/><rect x="302" y="221" width="56" height="6" rx="3" fill="#9fb3bb"/><rect x="384" y="196" width="80" height="44" rx="10" fill="#fff"/><rect x="394" y="208" width="40" height="7" rx="3" fill="#1f5560"/><rect x="394" y="221" width="56" height="6" rx="3" fill="#9fb3bb"/></svg></div>
+      <div class="tagl"><b>Client work</b>· Full stack · Australia</div>
+      <h3>Cringila General Medical Practice</h3>
+      <p>Designed and built the complete website for a medical practice in Australia, front end and back end.</p>
+      <ul><li>Responsive pages for services, doctor profiles and patient information.</li><li>Integrated online booking, Google Maps and a contact form.</li></ul>
+      <div class="chips"><span class="chip">Full stack</span><span class="chip">Responsive design</span><span class="chip">Online booking</span></div>
+      <div class="links2"><a href="https://cgmp.com.au">Visit cgmp.com.au →</a></div>
+    </article>
+    <article class="case">
+      <div class="rb" id="rb">
+        <div class="rsky"><span class="bub" id="bub">বলুন: "সামনে চলো"</span></div>
+        <div class="road"><div class="house" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M8 38 40 10l32 28v36H8z" fill="#f3d9a4"/><path d="M2 40 40 6l38 34" fill="none" stroke="#ff5a4e" stroke-width="7" stroke-linejoin="round"/><rect x="31" y="48" width="18" height="26" rx="3" fill="#0f1317"/></svg><b id="got"></b></div>
+          <div class="bot" id="bot" aria-hidden="true"><svg viewBox="0 0 120 110"><rect x="34" y="6" width="52" height="30" rx="4" fill="#e8a84c" class="pk"/><rect x="56" y="6" width="8" height="30" fill="#c9852f" class="pk"/><rect x="10" y="34" width="100" height="56" rx="16" fill="#7cc6b8"/><rect x="24" y="44" width="72" height="26" rx="9" fill="#0f1317"/><circle cx="46" cy="57" r="6" fill="#f3d9a4"/><circle cx="74" cy="57" r="6" fill="#f3d9a4"/><circle class="wh" cx="32" cy="92" r="14" fill="#0f1317"/><circle class="wh" cx="88" cy="92" r="14" fill="#0f1317"/><path class="wh" d="M32 82v20M22 92h20" stroke="#7cc6b8" stroke-width="3"/><path class="wh" d="M88 82v20M78 92h20" stroke="#7cc6b8" stroke-width="3"/></svg></div>
+        </div>
+        <div class="vc" id="vc"></div>
+        <small class="note">Illustration of the concept: example commands, not the robot's exact command set.</small>
+      </div>
+      <div class="tagl"><b>Academic</b>· Embedded systems</div>
+      <h3>Delivery robot with Bangla voice control</h3>
+      <p>A delivery robot prototype built around an ESP32 microcontroller that takes its commands in Bangla.</p>
+      <ul><li>Voice-command control logic drives the robot's movement and delivery operations.</li><li>A web-based HTML interface for interacting with the robot.</li></ul>
+      <div class="chips"><span class="chip">ESP32</span><span class="chip">Voice control</span><span class="chip">HTML</span><span class="chip">Hardware–software integration</span></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:18px;margin-top:40px}
+.bt{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.bt:hover{border-color:#ff5a4e66;transform:translateY(-3px)}
+.bt h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.bt p{color:var(--mute);margin:0;font-size:15px}
+.bt.big{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#1f262e,#151a20)}
+.bt.big h3{font-size:clamp(26px,3vw,34px);font-weight:800;letter-spacing:-.02em}
+.layers{display:grid;gap:10px;margin-top:24px}
+.layer{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;transition:transform .2s,border-color .2s}
+.layer:hover{transform:translateX(6px);border-color:var(--coral)}
+.layer i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-family:Sora;font-weight:800;font-size:14px;color:#1a0c0a}
+.layer b{font-family:Sora;font-size:16px;display:block}
+.layer small{color:var(--mute);font-size:13px}
+.layer em{font-style:normal;font-size:13px;color:var(--mute)}
+.big-n{font-family:Sora;font-weight:800;font-size:56px;line-height:1;letter-spacing:-.03em;color:var(--ink);margin-bottom:10px}
+.globe{position:absolute;right:-40px;top:-40px;width:170px;height:170px;opacity:.55}
+.bt>*:not(.globe){position:relative}
+.dots{display:flex;gap:-8px;margin-bottom:16px}
+.dots span{width:40px;height:40px;border-radius:50%;border:3px solid var(--bg2);margin-left:-10px;display:grid;place-items:center;font-family:Sora;font-weight:800;font-size:13px;color:#1a0c0a}
+.dots span:first-child{margin-left:0}
+.lang-swap{font-family:Sora;font-weight:800;font-size:44px;line-height:1.1;color:var(--sand);min-height:52px;margin-bottom:10px;transition:opacity .3s}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.bento{grid-template-columns:1fr}.bt.big{grid-column:auto;grid-row:auto}}
+</style>
+<section class="band" id="glance"><div class="wrap">
+  <h2>At a glance</h2>
+  <p class="lead">What I bring to a team, in short.</p>
+  <div class="bento">
+    <div class="bt big">
+      <h3>From pixels to firmware</h3>
+      <p>I work across the whole stack, from the interface a person taps to the code running on a microcontroller.</p>
+      <div class="layers">
+        <div class="layer"><i style="background:#ff5a4e">UI</i><div><b>Interfaces</b><small>React, TypeScript, Tailwind, HTML</small></div><em>PolyMatch</em></div>
+        <div class="layer"><i style="background:#f3d9a4">DB</i><div><b>Data &amp; logic</b><small>SQL, Python, matching algorithms</small></div><em>Coursework</em></div>
+        <div class="layer"><i style="background:#7cc6b8">IO</i><div><b>Networking</b><small>Wi-Fi, MQTT, IoT cloud</small></div><em>ECG</em></div>
+        <div class="layer"><i style="background:#c9a9ff">HW</i><div><b>Firmware</b><small>ESP32, Arduino C++, sensors</small></div><em>Robot</em></div>
+      </div>
+    </div>
+    <div class="bt">
+      <svg class="globe" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="80" fill="none" stroke="#2c3742" stroke-width="2"/><ellipse cx="90" cy="90" rx="36" ry="80" fill="none" stroke="#2c3742" stroke-width="2"/><path d="M10 90h160M22 50h136M22 130h136" stroke="#2c3742" stroke-width="2"/><path d="M62 58Q100 20 132 120" fill="none" stroke="#ff5a4e" stroke-width="3" stroke-dasharray="6 6"/><circle cx="62" cy="58" r="6" fill="#f3d9a4"/><circle cx="132" cy="120" r="6" fill="#ff5a4e"/></svg>
+      <div class="big-n">Live</div>
+      <h3>Shipped for a real client</h3>
+      <p>Dhaka → Australia: cgmp.com.au</p>
+    </div>
+    <div class="bt">
+      <div class="lang-swap" id="lsw">Match</div>
+      <h3>Bilingual by design</h3>
+      <p>Interfaces that switch between English and বাংলা.</p>
+    </div>
+    <div class="bt">
+      <div class="dots"><span style="background:#ff5a4e">M</span><span style="background:#f3d9a4"></span><span style="background:#7cc6b8"></span><span style="background:#c9a9ff"></span><span style="background:#9eabb6"></span></div>
+      <div class="big-n">5</div>
+      <h3>People I lead</h3>
+      <p>Delegating, tracking progress and keeping a team aligned.</p>
+    </div>
+    <div class="bt">
+      <div class="big-n" style="font-size:clamp(36px,4vw,50px)">CSE<span style="color:var(--coral)">+</span>MIS</div>
+      <h3>Code with business sense</h3>
+      <p>My MIS minor means I ask why a system is built, not only how.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.skills{background:var(--bg2);border-block:1px solid var(--line)}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.sg>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.sg>div:first-child{grid-column:span 2;background:linear-gradient(140deg,#3a1f20,#1b2229 70%)}
+.sg h3{font-size:18px;font-weight:700;margin-bottom:14px}
+.sg>div:first-child .chip{background:#0f1317;font-size:16px;font-weight:600;padding:8px 14px}
+.sf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:30px;color:var(--mute);font-size:15px}
+.sf span{margin-right:6px}
+.sf button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.sf button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#1a0c0a}
+.sg .chip{transition:opacity .25s,background .25s,border-color .25s,transform .25s}
+.sg.f .chip{opacity:.25}
+.sg.f .chip.on{opacity:1;background:#ff5a4e26;border-color:var(--coral);transform:translateY(-2px)}
+.sg{margin-top:20px}
+@media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sg{grid-template-columns:1fr}.sg>div:first-child{grid-column:auto}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills &amp; toolkit</h2>
+  <p class="lead">What I use to take an idea from a requirement to working software, and sometimes to working hardware.</p>
+  <div class="sf" id="sf" role="group" aria-label="Show skills used in a project"><span>Show what I used in:</span></div>
+  <div class="sg" id="sg"></div>
+</div></section>
+
+<style>
+.jr .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.tl{list-style:none;margin:36px 0 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 30px 26px}
+.tl li::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--coral)}
+.tl li:first-child::before{background:var(--coral)}
+.tl h3{font-size:19px;font-weight:700}
+.tl .at{color:var(--sand);font-size:14px;font-weight:500;margin:4px 0 6px}
+.tl p{margin:0;color:var(--mute)}
+.ed{display:grid;gap:14px;margin-top:36px}
+.ed>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.ed b{font-family:Sora;font-size:17px;display:block;margin-bottom:2px}
+.ed span{color:var(--mute);font-size:15px}
+.ed .chips{margin-top:10px}
+@media(max-width:900px){.jr .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band jr" id="journey"><div class="wrap">
+  <div>
+    <h2>Leadership</h2>
+    <ul class="tl">
+      <li><h3>Team leader and project supervisor</h3><div class="at">Current</div><p>Supervising a team of five across project initiatives: delegating tasks, monitoring progress and keeping work aligned with project goals.</p></li>
+      <li><h3>Campus ambassador</h3><div class="at">Education abroad agency</div><p>Led student outreach at IUB and acted as the link between students and international education advisers.</p></li>
+      <li><h3>Operations volunteer</h3><div class="at">Arka Fashion Week</div><p>Coordinated logistics and time-sensitive operations in a fast-paced event team.</p></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Education</h2>
+    <div class="ed">
+      <div><b>B.Sc. in Computer Science &amp; Engineering</b><span>Minor in MIS · Independent University, Bangladesh · 2023 to present</span></div>
+      <div><b>HSC, Science</b><span>Dr. Mahbubur Rahman Mollah College · 2021</span></div>
+      <div><b>SSC, Science</b><span>Narayanganj Ideal School · 2019</span></div>
+      <div><b>Languages</b><div class="chips"><span class="chip">Bengali</span><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Chinese, basic</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hints{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hints button{font:500 14px "JetBrains Mono",monospace;background:var(--card);color:var(--teal);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+.hints button:hover{border-color:var(--teal)}
+.term2{background:#0b0f12;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -30px #000}
+.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#141a1f;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.tbar i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.tbar span{margin-left:auto;font-family:"JetBrains Mono",monospace}
+.tout{height:340px;overflow-y:auto;padding:16px 18px;font:14px/1.7 "JetBrains Mono",monospace;color:var(--ink)}
+.tout .c{color:var(--mute)}.tout .h{color:var(--coral)}.tout .g{color:#7be3a8}.tout .y{color:var(--sand)}
+.tout a{color:var(--teal)}
+.tin{display:flex;align-items:center;gap:10px;padding:12px 18px;border-top:1px solid var(--line);font:14px "JetBrains Mono",monospace}
+.tin label{color:#7be3a8;white-space:nowrap}
+.tin input{flex:1;background:none;border:0;color:var(--ink);font:16px "JetBrains Mono",monospace;outline:none;min-height:36px}
+@media(max-width:900px){.tw{grid-template-columns:1fr}}
+.pal{position:fixed;inset:0;z-index:20;background:#05070acc;backdrop-filter:blur(6px);display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 16px}
+.pal.on{display:flex}
+.pbox{width:100%;max-width:560px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -20px #000}
+.pbox input{width:100%;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:16px Inter,sans-serif;padding:18px 20px;outline:none}
+.plist{list-style:none;margin:0;padding:8px;max-height:50vh;overflow-y:auto}
+.plist li{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:10px;cursor:pointer;min-height:44px;align-items:center}
+.plist li small{color:var(--mute)}
+.plist li[aria-selected=true]{background:var(--card2);box-shadow:inset 3px 0 0 var(--coral)}
+.pfoot{padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+</style>
+<section class="band" id="terminal"><div class="wrap tw">
+  <div>
+    <h2>Prefer the command line?</h2>
+    <p class="lead">Explore my portfolio the developer way. Type <span class="mono" style="color:var(--teal)">help</span> or tap a command.</p>
+    <div class="hints" id="hints"></div>
+  </div>
+  <div class="term2">
+    <div class="tbar"><i style="background:#ff5a4e"></i><i style="background:#f3d9a4"></i><i style="background:#7be3a8"></i><span>munim@portfolio: ~</span></div>
+    <div class="tout" id="tout" aria-live="polite"></div>
+    <form class="tin" id="tf"><label for="ti">munim@portfolio:~$</label><input id="ti" autocomplete="off" spellcheck="false" placeholder="type help"></form>
+  </div>
+</div></section>
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Command menu"><div class="pbox"><input id="pq" placeholder="Search sections and actions…" aria-label="Search commands"><ul class="plist" id="pl" role="listbox"></ul><div class="pfoot">↑ ↓ to move · Enter to choose · Esc to close</div></div></div>
+
+<style>
+.ct{background:var(--coral);color:#1a0c0a;overflow:hidden;padding-top:0}
+.big-m{margin:0 calc(-1*max(5vw,16px)) clamp(40px,6vw,72px);border-bottom:2px solid #1a0c0a22;padding-block:clamp(18px,3vw,30px)}
+.big-m div{display:flex;width:max-content;animation:slide 30s linear infinite}
+.big-m span{font:800 clamp(48px,9vw,120px)/1 Sora,sans-serif;letter-spacing:-.04em;white-space:nowrap;padding-right:.5em}
+.big-m span:nth-child(even){color:transparent;-webkit-text-stroke:2px #1a0c0a}
+.mag{transition:translate .2s ease-out}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ct h2{font-size:clamp(38px,6vw,68px)}
+.ct p{font-size:18px;max-width:44ch;margin:16px 0 0}
+.cl{display:grid;gap:12px}
+.cl>*{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#1a0c0a;color:var(--ink);border-radius:16px;padding:16px 20px;min-height:64px;text-decoration:none}
+.cl small{display:block;color:#c9a9a4;font-size:13px}
+.cl strong{font-weight:600;overflow-wrap:anywhere}
+.cl button{font:inherit;font-weight:700;background:var(--ink);color:#1a0c0a;border:0;border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer}
+footer{padding:26px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.ct .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band ct" id="contact"><div class="big-m" aria-hidden="true"><div id="bigm"></div></div><div class="wrap">
+  <div><h2>Let's build something.</h2><p>I'm looking for an entry-level software or web developer role. Email is the fastest way to reach me.</p></div>
+  <div class="cl">
+    <div><span><small>Email</small><strong>muhtasimhaque2@gmail.com</strong></span><button id="cp" type="button">Copy</button></div>
+    <a href="mailto:muhtasimhaque2@gmail.com"><span><small>Write to me</small><strong>Send an email</strong></span><span>→</span></a>
+    <a href="https://github.com/munim456"><span><small>GitHub</small><strong>github.com/munim456</strong></span><span>→</span></a>
+    <div><span><small>Based in</small><strong>Dhaka, Bangladesh</strong></span></div>
+  </div>
+</div></section>
+<footer><span>© 2026 Muhtasim Haque Munim</span><span>Designed and built by hand</span></footer>
+
+<script>
+{
+  const tech=["React","TypeScript","Python","Java","SQL","HTML & CSS","Tailwind CSS","Vite","ESP32","Arduino C++","MQTT","IoT","Linux","C++","Git & GitHub"];
+  document.getElementById('marq').innerHTML=[...tech,...tech].map(t=>`<span>${t}</span>`).join('');
+
+  const groups=[
+    ["Languages",["Python","Java","TypeScript","JavaScript","SQL","HTML & CSS","C++"]],
+    ["Web",["React 18","Vite","Tailwind CSS","Radix UI","React Router","Responsive design"]],
+    ["IoT & embedded",["ESP32","Arduino","AD8232 sensor","MQTT","Ubidots"]],
+    ["Data & AI",["Database design","SQL queries","AI model integration","Machine learning basics"]],
+    ["Systems & tools",["Linux (Ubuntu)","Command line","Git & GitHub","Draw.io: ER & UML","Trello"]],
+    ["Ways of working",["System analysis","Project management","Technical writing","Team leadership"]]
+  ];
+  const USED={
+    poly:["TypeScript","JavaScript","HTML & CSS","React 18","Vite","Tailwind CSS","Radix UI","React Router","Responsive design","Git & GitHub","System analysis"],
+    ecg:["C++","ESP32","Arduino","AD8232 sensor","MQTT","Ubidots","Git & GitHub"],
+    cgmp:["HTML & CSS","Responsive design","Project management"],
+    robot:["C++","HTML & CSS","ESP32","Arduino"]
+  };
+  const sg=document.getElementById('sg'),sf=document.getElementById('sf');
+  sg.innerHTML=groups.map(([t,s])=>`<div><h3>${t}</h3><div class="chips">${s.map(x=>`<span class="chip" data-s="${x}">${x}</span>`).join('')}</div></div>`).join('');
+  sf.insertAdjacentHTML('beforeend',[["all","All skills"],["poly","PolyMatch"],["ecg","ECG machine"],["cgmp","Medical website"],["robot","Robot"]].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join(''));
+  sf.addEventListener('click',e=>{
+    const b=e.target.closest('button');if(!b)return;
+    sf.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const k=b.dataset.k;sg.classList.toggle('f',k!=='all');
+    sg.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',k!=='all'&&USED[k].includes(c.dataset.s)));
+  });
+
+  // PolyMatch score: same formula as computeMatches() in the repo
+  const L={price:198,days:3};
+  const tp=document.getElementById('tp'),dl=document.getElementById('dl'),vf=document.getElementById('vf');
+  const arc=document.getElementById('arc'),sc=document.getElementById('sc'),bars=document.getElementById('bars');
+  const clamp=v=>Math.max(0,Math.min(1,v));
+  function score(){
+    const p=clamp(+tp.value/L.price),d=clamp(Math.max(1,+dl.value)/Math.max(L.days,1)),v=vf.checked?1:.4;
+    const s=Math.min(99,Math.max(1,Math.round((p*.5+d*.3+v*.2)*100)));
+    document.getElementById('tpo').textContent='৳'+tp.value+'/kg';
+    document.getElementById('dlo').textContent=dl.value+(dl.value==1?' day':' days');
+    arc.style.strokeDashoffset=402*(1-s/100);
+    arc.style.stroke=s>=85?'#7be3a8':s>=65?'#f3d9a4':'#ff5a4e';
+    sc.textContent=s+'%';
+    bars.innerHTML=[["Price · 50%",p],["Delivery · 30%",d],["Verified · 20%",v]].map(([n,x])=>`<div class="bar"><span>${n}</span><i><s style="width:${Math.round(x*100)}%"></s></i><em>${Math.round(x*100)}</em></div>`).join('');
+  }
+  [tp,dl,vf].forEach(e=>e.addEventListener('input',score));
+  score();
+
+  // ECG simulation
+  const cv=document.getElementById('ecg'),mon=document.getElementById('mon'),py=document.getElementById('py');
+  const lo=document.getElementById('lo'),ps=document.getElementById('ps');
+  const ctx=cv.getContext('2d');
+  let off=false,paused=false,t=0,buf=[],W=0,H=0;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function beat(x){
+    const c=x%1;
+    const g=(m,w,a)=>a*Math.exp(-(((c-m)/w)**2));
+    return 2050+g(.18,.035,180)-g(.36,.012,260)+g(.4,.016,1500)-g(.44,.014,420)+g(.68,.06,330)+(Math.random()-.5)*30;
+  }
+  function size(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0);buf=new Array(Math.ceil(W/2)).fill(off?0:2050);}
+  const ro=new ResizeObserver(size);ro.observe(cv);
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    ctx.strokeStyle='#1f2a30';ctx.lineWidth=1;
+    for(let x=0;x<W;x+=20){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}
+    for(let y=0;y<H;y+=20){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+    ctx.strokeStyle=off?'#ff5a4e':'#7be3a8';ctx.lineWidth=2;ctx.beginPath();
+    buf.forEach((v,i)=>{const y=H-8-(v/4095)*(H-16)*1.6+H*.35;const yy=off?H-10:y;i?ctx.lineTo(i*2,yy):ctx.moveTo(0,yy)});
+    ctx.stroke();
+  }
+  let last=0,pub=0;
+  function step(ts){
+    if(!paused){
+      const dt=Math.min(50,ts-last||16);last=ts;t+=dt/900;
+      for(let k=0;k<2;k++){buf.push(off?0:beat(t+k*.004));buf.shift()}
+      draw();
+      if(ts-pub>400){pub=ts;const v=off?0:Math.round(beat(t));py.textContent=`{"ecg_sensor_data": {"value": ${v}}}`}
+    }else last=ts;
+    if(!reduce)requestAnimationFrame(step);
+  }
+  if(reduce){for(let i=0;i<400;i++){t+=.01;buf.push(beat(t));buf.shift()}draw();py.textContent='{"ecg_sensor_data": {"value": 2050}}'}
+  else requestAnimationFrame(step);
+  lo.addEventListener('click',()=>{off=!off;lo.setAttribute('aria-pressed',off);lo.textContent=off?'Reattach electrode':'Detach electrode';mon.classList.toggle('off',off);document.getElementById('lv').textContent=off?'Leads off · sending 0':'Streaming';if(reduce)draw()});
+  ps.addEventListener('click',()=>{paused=!paused;ps.setAttribute('aria-pressed',paused);ps.textContent=paused?'Resume':'Pause'});
+
+  const cp=document.getElementById('cp');
+  cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('muhtasimhaque2@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select to copy'}setTimeout(()=>cp.textContent='Copy',2000)});
+
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const EMAIL='muhtasimhaque2@gmail.com';
+
+  // Typing headline
+  const rot=document.getElementById('rot');
+  const words=['web apps.','IoT devices.','B2B platforms.','full websites.','things that work.'];
+  if(!reduce){
+    let wi=0,ci=words[0].length,del=true;
+    const tick=()=>{
+      const w=words[wi];
+      if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}
+      else{ci++;if(ci>=words[wi].length){del=true;rot.textContent=words[wi];return setTimeout(tick,1800)}}
+      rot.textContent=words[wi].slice(0,Math.max(ci,0))||' ';
+      setTimeout(tick,del?40:75);
+    };
+    setTimeout(tick,1800);
+  }
+
+  // Cursor glow + parallax cards
+  const hero=document.getElementById('top'),glow=document.getElementById('glow'),wins=[...document.querySelectorAll('.win')];
+  if(!reduce&&matchMedia('(pointer:fine)').matches){
+    hero.addEventListener('pointermove',e=>{
+      const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      glow.style.setProperty('--mx',(x*100)+'%');glow.style.setProperty('--my',(y*100)+'%');
+      wins.forEach((w,i)=>{const d=(i+1)*10;w.style.translate=`${(x-.5)*d}px ${(y-.5)*d}px`});
+    });
+    hero.addEventListener('pointerleave',()=>wins.forEach(w=>w.style.translate='0 0'));
+  }
+
+  // Scroll progress
+  const prog=document.getElementById('prog');
+  const onScroll=()=>{const h=document.documentElement;prog.style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Bilingual tile
+  const lsw=document.getElementById('lsw'),pairs=['Match','ম্যাচ','Supplier','সরবরাহকারী','Verified','যাচাইকৃত'];
+  let li=0;
+  if(!reduce)setInterval(()=>{lsw.style.opacity=0;setTimeout(()=>{li=(li+1)%pairs.length;lsw.textContent=pairs[li];lsw.style.opacity=1},300)},2200);
+
+  // Terminal
+  const tout=document.getElementById('tout'),ti=document.getElementById('ti');
+  const P=[
+    ['polymatch','PolyMatch Connect','B2B marketplace for Bangladesh’s textile supply chain · React, TypeScript, Vite','https://github.com/munim456/PolyConnect'],
+    ['ecg','IoT ECG machine','ESP32 + AD8232 streaming heart signals over MQTT to Ubidots','https://github.com/munim456/ECG_Machine'],
+    ['cgmp','Cringila General Medical Practice','Full website for a medical practice in Australia, with online booking','https://cgmp.com.au'],
+    ['robot','Delivery robot','ESP32 delivery robot driven by Bangla voice commands','']
+  ];
+  const CMDS={
+    help:()=>`<span class="y">Available commands</span>
+  <span class="g">whoami</span>      who I am
+  <span class="g">projects</span>    things I've built
+  <span class="g">open</span> &lt;name&gt; details of one project (e.g. open ecg)
+  <span class="g">skills</span>      my toolkit
+  <span class="g">education</span>   where I study
+  <span class="g">contact</span>     how to reach me
+  <span class="g">clear</span>       clear the screen`,
+    whoami:()=>`Muhtasim Haque Munim
+CSE student (minor in MIS) at Independent University, Bangladesh.
+Looking for an <span class="h">entry-level software / web developer</span> role.`,
+    projects:()=>P.map(p=>`<span class="g">${p[0].padEnd(10)}</span>${p[1]}`).join('\n')+`\n<span class="c">Type "open &lt;name&gt;" for details.</span>`,
+    skills:()=>groups.map(([t,s])=>`<span class="y">${t}:</span> ${s.join(', ')}`).join('\n'),
+    education:()=>`B.Sc. in CSE, minor in MIS · Independent University, Bangladesh · 2023 to present
+HSC, Science · 2021
+SSC, Science · 2019`,
+    contact:()=>`email   <a href="mailto:${EMAIL}">${EMAIL}</a>
+github  <a href="https://github.com/munim456">github.com/munim456</a>
+based   Dhaka, Bangladesh`,
+    ls:()=>CMDS.projects(),
+    sudo:a=>a.join(' ')==='hire munim'?`<span class="g">[sudo] permission granted.</span> Great choice. Reach me at <a href="mailto:${EMAIL}">${EMAIL}</a>`:`<span class="h">Nice try.</span> Hint: sudo hire munim`,
+    hire:()=>CMDS.sudo(['hire','munim'])
+  };
+  function print(cmd,out){tout.insertAdjacentHTML('beforeend',`${cmd!==null?`<div><span class="g">munim@portfolio:~$</span> ${esc(cmd)}</div>`:''}<div style="white-space:pre-wrap;margin-bottom:10px">${out}</div>`);tout.scrollTop=tout.scrollHeight}
+  function run(raw){
+    const [c,...a]=raw.trim().toLowerCase().split(/\s+/);
+    if(!c)return;
+    if(c==='clear'){tout.innerHTML='';return}
+    if(c==='open'){const p=P.find(x=>x[0]===a[0]);return print(raw,p?`<span class="y">${p[1]}</span>\n${p[2]}${p[3]?`\n<a href="${p[3]}">${p[3]}</a>`:''}`:`<span class="h">No project "${esc(a[0]||'')}".</span> Try: ${P.map(x=>x[0]).join(', ')}`)}
+    print(raw,CMDS[c]?CMDS[c](a):`<span class="h">command not found:</span> ${esc(c)}. Type <span class="g">help</span>.`);
+  }
+  print(null,`<span class="c">Welcome to Munim's portfolio shell. Last login: today.</span>\nType <span class="g">help</span> to see what you can do.`);
+  document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();run(ti.value);ti.value=''});
+  document.getElementById('hints').innerHTML=['whoami','projects','open polymatch','skills','contact','sudo hire munim'].map(h=>`<button type="button" data-c="${h}">${h}</button>`).join('');
+  document.getElementById('hints').addEventListener('click',e=>{const b=e.target.closest('button');if(b)run(b.dataset.c)});
+
+  // Command palette
+  const pal=document.getElementById('pal'),pq=document.getElementById('pq'),pl=document.getElementById('pl');
+  const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
+  const ACT=[
+    ['Selected work','Section',go('work')],['PolyMatch Connect demo','Project',go('work')],['IoT ECG machine demo','Project',()=>document.getElementById('mon').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],
+    ['At a glance','Section',go('glance')],['Skills & toolkit','Section',go('skills')],['Leadership & education','Section',go('journey')],
+    ['Terminal','Section',()=>{go('terminal')();setTimeout(()=>ti.focus({preventScroll:true}),500)}],['Contact','Section',go('contact')],
+    ['Copy email address','Action',async()=>{try{await navigator.clipboard.writeText(EMAIL)}catch(e){}}],
+    ['Open GitHub profile','Link',()=>{location.href='https://github.com/munim456'}]
+  ];
+  let sel=0,shown=ACT;
+  function render(){
+    const q=pq.value.toLowerCase();shown=ACT.filter(a=>a[0].toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,shown.length-1));
+    pl.innerHTML=shown.map((a,i)=>`<li role="option" data-i="${i}" aria-selected="${i===sel}"><span>${esc(a[0])}</span><small>${a[1]}</small></li>`).join('')||'<li><small>No matches</small></li>';
+  }
+  const open=()=>{pal.classList.add('on');pq.value='';sel=0;render();pq.focus()};
+  const close=()=>pal.classList.remove('on');
+  const choose=i=>{const a=shown[i];close();if(a)a[2]()};
+  document.getElementById('kb').addEventListener('click',open);
+  addEventListener('keydown',e=>{
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('on')?close():open()}
+    else if(pal.classList.contains('on')){
+      if(e.key==='Escape')close();
+      else if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%Math.max(1,shown.length);render()}
+      else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+shown.length)%Math.max(1,shown.length);render()}
+      else if(e.key==='Enter'){e.preventDefault();choose(sel)}
+    }
+  });
+  pq.addEventListener('input',()=>{sel=0;render()});
+  pl.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)choose(+li.dataset.i)});
+  pal.addEventListener('click',e=>{if(e.target===pal)close()});
+  // Robot demo
+  const bot=document.getElementById('bot'),bub=document.getElementById('bub'),got=document.getElementById('got');
+  let pos=0,done=false;
+  const R=[['সামনে চলো','Go forward',1],['পিছনে যাও','Go back',-1],['থামো','Stop',0],['ডেলিভারি দাও','Deliver',2]];
+  document.getElementById('vc').innerHTML=R.map((r,i)=>`<button type="button" data-i="${i}">${r[0]} <small>${r[1]}</small></button>`).join('');
+  const place=()=>{const road=bot.parentElement;const max=road.clientWidth-bot.offsetWidth-80;bot.style.left=Math.max(0,max*pos/3)+'px'};
+  new ResizeObserver(place).observe(document.getElementById('rb'));
+  document.getElementById('vc').addEventListener('click',e=>{
+    const b=e.target.closest('button');if(!b)return;
+    const [bn,en,a]=R[+b.dataset.i];
+    bub.textContent='"'+bn+'"';bub.classList.add('pop');setTimeout(()=>bub.classList.remove('pop'),200);
+    bot.classList.remove('go','back');
+    if(a===1&&pos<3){pos++;bot.classList.add('go')}
+    else if(a===-1&&pos>0){pos--;bot.classList.add('back')}
+    else if(a===2){
+      if(pos===3&&!done){done=true;bot.classList.add('done');got.textContent='Delivered ✓'}
+      else if(done){done=false;bot.classList.remove('done');got.textContent='';pos=0;bot.classList.add('back')}
+      else{bub.textContent='"'+bn+'" · আগে বাড়ি পৌঁছাতে হবে'}
+    }
+    place();setTimeout(()=>bot.classList.remove('go','back'),900);
+  });
+
+  // Spotlight borders on cards
+  document.querySelectorAll('.case,.bt,.sg>div,.demo,.ed>div').forEach(c=>c.classList.add('spot'));
+  if(matchMedia('(pointer:fine)').matches){
+    document.addEventListener('pointermove',e=>{
+      const c=e.target.closest&&e.target.closest('.spot');if(!c)return;
+      const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px');
+    },{passive:true});
+    // Magnetic buttons
+    if(!reduce)document.querySelectorAll('.btn.p,.hire,.cl button').forEach(b=>{
+      b.classList.add('mag');
+      b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.25}px ${(e.clientY-r.top-r.height/2)*.35}px`});
+      b.addEventListener('pointerleave',()=>b.style.translate='0 0');
+    });
+  }
+
+  // Contact banner
+  const bw=["Let's build something","Open to work","Let's build something","Hire Munim"];
+  document.getElementById('bigm').innerHTML=[...bw,...bw].map(t=>`<span>${t} ✦</span>`).join('');
+}
+</script>
+</body>
+</html>
