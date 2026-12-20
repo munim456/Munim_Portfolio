@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhtasim Haque Munim portfolio</title>
-<meta name="claude:search" content="A one-page illustrated developer portfolio for a computer science student seeking software and web developer roles. Visitors can try live mini demos: a B2B marketplace match-score calculator, a streaming ECG monitor with a leads-off switch, and a delivery robot driven by Bangla command buttons, plus an interactive terminal and a Ctrl+K command menu. Dark charcoal design with coral accents, an illustrated hero scene of a laptop, circuit board and robot, project cover art, icon-led skills and timeline, and contact links.">
+<meta name="claude:search" content="A one-page illustrated developer portfolio for a computer science student seeking software and web developer roles. Visitors can try live mini demos: a clinic live-queue simulator, a B2B marketplace match-score calculator, a streaming ECG monitor with a leads-off switch, and a delivery robot driven by Bangla command buttons, plus an interactive terminal and a Ctrl+K command menu. Dark charcoal design with coral accents, an illustrated hero scene of a laptop, circuit board and robot, project cover art, icon-led skills and timeline, and contact links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -99,14 +99,14 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
     <div>
       <div class="status"><b></b>Open to entry-level developer roles</div>
       <h1>Muhtasim Haque Munim<span class="sub">I build <em id="rot">web apps.</em><span class="cur"></span></span></h1>
-      <p class="lead">CSE student at Independent University, Bangladesh (MIS minor). I ship full websites, React + TypeScript apps and IoT devices, from a B2B marketplace for Bangladesh's garment industry to an ECG monitor that streams to the cloud.</p>
+      <p class="lead">CSE student at Independent University, Bangladesh (MIS minor). I ship full websites, React and Django web apps and IoT devices, from a clinic live-queue system and a B2B marketplace for Bangladesh's garment industry to an ECG monitor that streams to the cloud.</p>
       <div class="cta">
         <a class="btn p" href="#work">View my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn s" href="https://github.com/munim456"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>
         <a class="btn s" href="#contact">Get in touch</a>
       </div>
       <div class="stats">
-        <div><b>4</b><small>projects built</small></div>
+        <div><b>5</b><small>projects built</small></div>
         <div><b style="color:var(--coral)">1</b><small>live client site</small></div>
         <div><b>5</b><small>person team led</small></div>
         <div><b>2</b><small>languages in UI</small></div>
@@ -343,6 +343,62 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
   </article>
 
   <style>
+  .qd{background:#0a0e11;border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:14px;align-items:stretch}
+  .ns{background:linear-gradient(160deg,#1f3a36,#13211f);border:1px solid #2c6b60;border-radius:12px;padding:14px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+  .ns small{color:var(--teal);font-size:12px;font-weight:600;letter-spacing:.02em}
+  .ns b{display:block;font:800 clamp(36px,5vw,48px)/1.05 Sora,sans-serif;margin:6px 0 4px;transition:transform .25s}
+  .ns b.pop{transform:scale(1.12)}
+  .ns span{color:var(--mute);font-size:12px}
+  .wl h4{margin:0 0 8px;font:600 12px Inter,sans-serif;color:var(--mute)}
+  .wl ol{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:150px;overflow:auto}
+  .wl li{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:13px}
+  .wl li b{font-family:Sora,sans-serif}
+  .wl li em{font-style:normal;color:var(--sand);font-size:12px}
+  .wl .empty{color:var(--mute);font-size:13px;padding:6px 2px}
+  .case .wl li{display:flex;grid-template-columns:none;gap:8px}
+  .case .wl li::before{display:none}
+  .qmsg{margin-top:10px;font-size:12.5px;color:var(--mute);min-height:20px}
+  @media(max-width:440px){.qd{grid-template-columns:1fr}}
+  </style>
+  <article class="case rv">
+    <div>
+      <div class="cover" aria-hidden="true"><svg viewBox="0 0 520 170">
+        <rect width="520" height="170" fill="#14201f"/>
+        <rect x="24" y="24" width="150" height="122" rx="12" fill="#1a2128" stroke="#2a3540"/>
+        <rect x="24" y="24" width="150" height="26" rx="12" fill="#6fd0bd"/><rect x="24" y="38" width="150" height="12" fill="#6fd0bd"/>
+        <text x="99" y="42" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#0e1216">Book appointment</text>
+        <g fill="#2a3540"><rect x="38" y="62" width="34" height="22" rx="5"/><rect x="82" y="62" width="34" height="22" rx="5"/><rect x="126" y="62" width="34" height="22" rx="5"/><rect x="38" y="92" width="34" height="22" rx="5"/><rect x="126" y="92" width="34" height="22" rx="5"/></g>
+        <rect x="82" y="92" width="34" height="22" rx="5" fill="#ff5a4e"/>
+        <text x="99" y="107" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="10" fill="#1a0c0a">10:30</text>
+        <rect x="38" y="122" width="122" height="14" rx="7" fill="#6be3a033"/><text x="99" y="132" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#6be3a0">✓ Confirmation sent</text>
+        <path class="flow" d="M180 85H232" stroke="#f3d9a4" stroke-width="2" stroke-dasharray="5 7"/>
+        <g transform="translate(240 40)"><rect width="110" height="92" rx="12" fill="#1a2128" stroke="#2a3540"/><circle cx="55" cy="34" r="16" fill="#f3d9a4"/><path d="M47 34l6 6 10-12" fill="none" stroke="#1a0c0a" stroke-width="3" stroke-linecap="round"/><text x="55" y="70" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#eef2f5">Check-in</text><text x="55" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#9aa8b4">at reception</text></g>
+        <path class="flow" d="M356 85H392" stroke="#f3d9a4" stroke-width="2" stroke-dasharray="5 7"/>
+        <g transform="translate(398 22)"><rect width="104" height="126" rx="12" fill="#1f3a36" stroke="#2c6b60"/><text x="52" y="24" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="10" fill="#6fd0bd">NOW SERVING</text><text x="52" y="62" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="30" fill="#eef2f5">A-07</text><rect x="16" y="78" width="72" height="12" rx="6" fill="#ffffff14"/><rect x="16" y="96" width="72" height="12" rx="6" fill="#ffffff14"/><text x="52" y="87" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#9aa8b4">next A-08</text><text x="52" y="105" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#9aa8b4">then A-09</text></g>
+      </svg></div>
+      <div class="tagl"><b>New</b>Web app · Python + Django</div>
+      <h3>ClinicQ</h3>
+      <p>A clinic appointment and live queue system. Patients book appointments, check in at reception and follow their place in the queue live, while doctors call the next patient with one click.</p>
+      <ul>
+        <li>Built the live queue module: receptionist check-in, the doctor’s “call next patient” page and a public “Now Serving” display screen.</li>
+        <li>Added booking confirmations, doctor leave notices and one-time password (OTP) security rules.</li>
+        <li>Wrote automated tests; the system runs on Docker with PostgreSQL, Redis and GitHub Actions CI.</li>
+      </ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span></div>
+      <div class="links2"><a href="https://github.com/Arafat77-alt/ClinicQ">View code on GitHub →</a></div>
+    </div>
+    <div class="demo">
+      <div class="dh"><div><b>Live queue, simulated</b><br><small>How check-in and “call next” work</small></div><span class="try">Try it</span></div>
+      <div class="qd">
+        <div class="ns" aria-live="polite"><small>NOW SERVING</small><b id="qnow">A-07</b><span id="qdoc">Dr. Rahman · Room 3</span></div>
+        <div class="wl"><h4>Waiting</h4><ol id="qlist"></ol></div>
+      </div>
+      <div class="qmsg" id="qmsg">Check in a patient, then call the next one.</div>
+      <div class="sw"><button id="qin" type="button">Check in patient</button><button id="qnext" type="button">Call next patient</button></div>
+    </div>
+  </article>
+
+  <style>
   .twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .twin .case{display:block}
   .rb{background:linear-gradient(180deg,#1b2a30,#141c21);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:16px}
@@ -425,7 +481,7 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
       <p>I work across the whole stack, from the interface a person taps to the code running on a microcontroller.</p>
       <div class="layers">
         <div class="layer"><i style="background:#ff5a4e"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/></svg></i><div><b>Interfaces</b><small>React, TypeScript, Tailwind, HTML</small></div><em>PolyMatch</em></div>
-        <div class="layer"><i style="background:#f3d9a4"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></i><div><b>Data &amp; logic</b><small>SQL, Python, matching algorithms</small></div><em>Coursework</em></div>
+        <div class="layer"><i style="background:#f3d9a4"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></i><div><b>Data &amp; logic</b><small>Python, Django, PostgreSQL, SQL</small></div><em>ClinicQ</em></div>
         <div class="layer"><i style="background:#6fd0bd"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"/></svg></i><div><b>Networking</b><small>Wi-Fi, MQTT, IoT cloud</small></div><em>ECG</em></div>
         <div class="layer"><i style="background:#b9a3ff"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></i><div><b>Firmware</b><small>ESP32, Arduino C++, sensors</small></div><em>Robot</em></div>
       </div>
@@ -507,7 +563,7 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
   <div>
     <div class="sh"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f3d9a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span><h2>Education</h2></div>
     <div class="ed">
-      <div class="rv"><i style="color:var(--coral)">BSc</i><div><b>B.Sc. in Computer Science &amp; Engineering</b><span>Minor in MIS · Independent University, Bangladesh · 2023 to present</span></div></div>
+      <div class="rv"><i style="color:var(--coral)">BSc</i><div><b>B.Sc. in Computer Science &amp; Engineering</b><span>Minor in MIS · Independent University, Bangladesh · 2023 to present · CGPA 3.28</span></div></div>
       <div class="rv"><i style="color:var(--sand)">HSC</i><div><b>HSC, Science</b><span>Dr. Mahbubur Rahman Mollah College · 2021</span></div></div>
       <div class="rv"><i style="color:var(--teal)">SSC</i><div><b>SSC, Science</b><span>Narayanganj Ideal School · 2019</span></div></div>
       <div class="rv"><i style="color:var(--lav)">Aa</i><div><b>Languages</b><div class="chips"><span class="chip">Bengali</span><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Chinese, basic</span></div></div></div>
@@ -594,7 +650,7 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
 
 <script>
 {
-  const tech=["React","TypeScript","Python","Java","SQL","HTML & CSS","Tailwind CSS","Vite","ESP32","Arduino C++","MQTT","IoT","Linux","C++","Git & GitHub"];
+  const tech=["React","TypeScript","Python","Django","PostgreSQL","Docker","Java","SQL","HTML & CSS","Tailwind CSS","Vite","ESP32","Arduino C++","MQTT","IoT","Linux","C++","Git & GitHub"];
   document.getElementById('marq').innerHTML=[...tech,...tech].map(t=>`<span>${t}</span>`).join('');
 
   const IC={
@@ -607,13 +663,14 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
   };
   const groups=[
     ["Languages","code","#ff5a4e",["Python","Java","TypeScript","JavaScript","SQL","HTML & CSS","C++"]],
-    ["Web","web","#f3d9a4",["React 18","Vite","Tailwind CSS","Radix UI","React Router","Responsive design"]],
+    ["Web & backend","web","#f3d9a4",["React 18","Django","Vite","Tailwind CSS","Radix UI","React Router","Responsive design"]],
     ["IoT & embedded","chip","#6fd0bd",["ESP32","Arduino","AD8232 sensor","MQTT","Ubidots"]],
-    ["Data & AI","db","#b9a3ff",["Database design","SQL queries","AI model integration","Machine learning basics"]],
-    ["Systems & tools","term","#6be3a0",["Linux (Ubuntu)","Command line","Git & GitHub","Draw.io: ER & UML","Trello"]],
-    ["Ways of working","team","#9aa8b4",["System analysis","Project management","Technical writing","Team leadership"]]
+    ["Data & AI","db","#b9a3ff",["Database design","SQL queries","PostgreSQL","Redis","AI model integration","Machine learning basics"]],
+    ["Systems & tools","term","#6be3a0",["Linux (Ubuntu)","Command line","Git & GitHub","Docker","GitHub Actions (CI)","Draw.io: ER & UML","Trello"]],
+    ["Ways of working","team","#9aa8b4",["System analysis","Automated testing","Project management","Technical writing","Team leadership"]]
   ];
   const USED={
+    clinicq:["Python","HTML & CSS","Django","PostgreSQL","Redis","SQL queries","Database design","Docker","GitHub Actions (CI)","Git & GitHub","Automated testing","Linux (Ubuntu)"],
     poly:["TypeScript","JavaScript","HTML & CSS","React 18","Vite","Tailwind CSS","Radix UI","React Router","Responsive design","Git & GitHub","System analysis"],
     ecg:["C++","ESP32","Arduino","AD8232 sensor","MQTT","Ubidots","Git & GitHub"],
     cgmp:["HTML & CSS","Responsive design","Project management"],
@@ -621,7 +678,7 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
   };
   const sg=document.getElementById('sg'),sf=document.getElementById('sf');
   sg.innerHTML=groups.map(([t,ic,col,s])=>`<div class="rv"><div class="hd"><i style="background:${col}"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${IC[ic]}</svg></i><h3>${t}</h3></div><div class="chips">${s.map(x=>`<span class="chip" data-s="${x}">${x}</span>`).join('')}</div></div>`).join('');
-  sf.insertAdjacentHTML('beforeend',[["all","All skills"],["poly","PolyMatch"],["ecg","ECG machine"],["cgmp","Medical website"],["robot","Robot"]].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join(''));
+  sf.insertAdjacentHTML('beforeend',[["all","All skills"],["clinicq","ClinicQ"],["poly","PolyMatch"],["ecg","ECG machine"],["cgmp","Medical website"],["robot","Robot"]].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join(''));
   sf.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
     sf.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -721,6 +778,7 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
   // Terminal
   const tout=document.getElementById('tout'),ti=document.getElementById('ti');
   const P=[
+    ['clinicq','ClinicQ','Clinic appointment and live queue system · Python, Django, PostgreSQL, Redis, Docker','https://github.com/Arafat77-alt/ClinicQ'],
     ['polymatch','PolyMatch Connect','B2B marketplace for Bangladesh’s textile supply chain · React, TypeScript, Vite','https://github.com/munim456/PolyConnect'],
     ['ecg','IoT ECG machine','ESP32 + AD8232 streaming heart signals over MQTT to Ubidots','https://github.com/munim456/ECG_Machine'],
     ['cgmp','Cringila General Medical Practice','Full website for a medical practice in Australia, with online booking','https://cgmp.com.au'],
@@ -740,7 +798,7 @@ CSE student (minor in MIS) at Independent University, Bangladesh.
 Looking for an <span class="h">entry-level software / web developer</span> role.`,
     projects:()=>P.map(p=>`<span class="g">${p[0].padEnd(10)}</span>${p[1]}`).join('\n')+`\n<span class="c">Type "open &lt;name&gt;" for details.</span>`,
     skills:()=>groups.map(([t,,,s])=>`<span class="y">${t}:</span> ${esc(s.join(', '))}`).join('\n'),
-    education:()=>`B.Sc. in CSE, minor in MIS · Independent University, Bangladesh · 2023 to present
+    education:()=>`B.Sc. in CSE, minor in MIS · Independent University, Bangladesh · 2023 to present · CGPA 3.28
 HSC, Science · 2021
 SSC, Science · 2019`,
     contact:()=>`email   <a href="mailto:${EMAIL}">${EMAIL}</a>
@@ -760,14 +818,14 @@ based   Dhaka, Bangladesh`,
   }
   print(null,`<span class="c">Welcome to Munim's portfolio shell.</span>\nType <span class="g">help</span> to see what you can do.`);
   document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();run(ti.value);ti.value=''});
-  document.getElementById('hints').innerHTML=['whoami','projects','open polymatch','skills','contact','sudo hire munim'].map(h=>`<button type="button" data-c="${h}">${h}</button>`).join('');
+  document.getElementById('hints').innerHTML=['whoami','projects','open clinicq','skills','contact','sudo hire munim'].map(h=>`<button type="button" data-c="${h}">${h}</button>`).join('');
   document.getElementById('hints').addEventListener('click',e=>{const b=e.target.closest('button');if(b)run(b.dataset.c)});
 
   // Command palette
   const pal=document.getElementById('pal'),pq=document.getElementById('pq'),pl=document.getElementById('pl');
   const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
   const ACT=[
-    ['Selected work','Section',go('work')],['PolyMatch Connect demo','Project',go('work')],['IoT ECG machine demo','Project',()=>document.getElementById('mon').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],
+    ['Selected work','Section',go('work')],['ClinicQ live queue demo','Project',()=>document.getElementById('qnow').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],['PolyMatch Connect demo','Project',go('work')],['IoT ECG machine demo','Project',()=>document.getElementById('mon').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],
     ['At a glance','Section',go('glance')],['Skills & toolkit','Section',go('skills')],['Leadership & education','Section',go('journey')],
     ['Terminal','Section',()=>{go('terminal')();setTimeout(()=>ti.focus({preventScroll:true}),500)}],['Contact','Section',go('contact')],
     ['Copy email address','Action',async()=>{try{await navigator.clipboard.writeText(EMAIL)}catch(e){}}],
@@ -794,6 +852,14 @@ based   Dhaka, Bangladesh`,
   pq.addEventListener('input',()=>{sel=0;render()});
   pl.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)choose(+li.dataset.i)});
   pal.addEventListener('click',e=>{if(e.target===pal)close()});
+
+  // ClinicQ queue demo
+  const qnow=document.getElementById('qnow'),qlist=document.getElementById('qlist'),qmsg=document.getElementById('qmsg');
+  let qn=10,waiting=['A-08','A-09'];
+  const qrender=()=>{qlist.innerHTML=waiting.length?waiting.map((t,i)=>`<li><b>${t}</b><em>~${(i+1)*8} min</em></li>`).join(''):'<li class="empty">No one waiting</li>'};
+  qrender();
+  document.getElementById('qin').addEventListener('click',()=>{if(waiting.length>=6){qmsg.textContent='Queue is full for this demo. Call the next patient.';return}const t='A-'+String(qn++).padStart(2,'0');waiting.push(t);qrender();qmsg.textContent=`${t} checked in. Estimated wait ~${waiting.length*8} min.`});
+  document.getElementById('qnext').addEventListener('click',()=>{if(!waiting.length){qmsg.textContent='No patients waiting. Check someone in first.';return}const t=waiting.shift();qnow.textContent=t;qnow.classList.add('pop');setTimeout(()=>qnow.classList.remove('pop'),250);qrender();qmsg.textContent=`Calling ${t} to Room 3. The public display updates for everyone.`});
 
   // Robot demo
   const bot=document.getElementById('bot'),bub=document.getElementById('bub'),got=document.getElementById('got');
