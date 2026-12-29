@@ -7,14 +7,15 @@ I'm a Computer Science & Engineering student at Independent University, Banglade
 ## What's on the site
 
 - **About me:** education, certification, skills and experience.
-- **Projects**, each with an interactive demo you can try in the browser:
+- **Projects**, most with an interactive demo you can try in the browser:
+  - **Cringila General Medical Practice:** the live website I built for a client in Australia.
   - **ClinicQ:** a live queue demo where you check in patients and call the next one.
-  - **PolyMatch Connect:** sliders that show how the supplier-matching score changes.
-  - **IoT ECG Monitor:** a simulated ECG signal with leads-off detection.
   - **SplitBD:** add trip costs and see the fewest payments that settle the group.
   - **Offside:** move the players to see when the attacker is offside.
-  - **PolyConnect:** agree on a price, then follow an order through its stages.
   - **Bangla Voice Delivery Robot:** an animated robot demo.
+  - **IoT ECG Monitor:** a simulated ECG signal with leads-off detection.
+  - **PolyConnect:** agree on a price, then follow an order through its stages.
+  - **PolyMatch Connect:** sliders that show how the supplier-matching score changes.
 - **Skills filter:** filter skills by project.
 - **Terminal:** type commands such as `open clinicq`.
 - **Command menu:** press **Ctrl + K** to jump anywhere.
