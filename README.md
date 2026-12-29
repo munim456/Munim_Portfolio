@@ -11,6 +11,8 @@ I'm a Computer Science & Engineering student at Independent University, Banglade
   - **ClinicQ:** a live queue demo where you check in patients and call the next one.
   - **PolyMatch Connect:** sliders that show how the supplier-matching score changes.
   - **IoT ECG Monitor:** a simulated ECG signal with leads-off detection.
+  - **SplitBD:** add trip costs and see the fewest payments that settle the group.
+  - **Offside:** move the players to see when the attacker is offside.
   - **Bangla Voice Delivery Robot:** an animated robot demo.
 - **Skills filter:** filter skills by project.
 - **Terminal:** type commands such as `open clinicq`.

@@ -105,7 +105,7 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
         <a class="btn s" href="#contact">Get in touch</a>
       </div>
       <div class="stats">
-        <div><b>5</b><small>projects built</small></div>
+        <div><b>7</b><small>projects built</small></div>
         <div><b style="color:var(--coral)">1</b><small>live client site</small></div>
         <div><b>5</b><small>person team led</small></div>
         <div><b>2</b><small>languages in UI</small></div>
@@ -398,6 +398,102 @@ nav .hire{background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px
   </article>
 
   <style>
+  .exps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .exps button{font:inherit;text-align:left;min-height:52px;padding:8px 12px;border-radius:11px;border:1px solid var(--line);background:#0a0e11;color:var(--mute);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+  .exps button b{display:block;color:inherit;font:600 13.5px Inter,sans-serif}
+  .exps button small{font-size:12px;color:var(--mute)}
+  .exps button em{font:700 14px Sora,sans-serif;white-space:nowrap}
+  .exps button[aria-pressed=true]{border-color:var(--teal);background:#13211f;color:var(--ink)}
+  .bals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+  .bals div{background:var(--card2);border-radius:11px;padding:8px 4px;text-align:center;font-size:12.5px}
+  .bals b{display:block;font:700 14px Sora,sans-serif}
+  .pays{background:#0a0e11;border:1px solid var(--line);border-radius:14px;padding:14px;min-height:172px}
+  .pays h4{margin:0 0 10px;font:700 14px Sora,sans-serif}
+  .pays .row{display:flex;justify-content:space-between;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:13.5px;margin-top:6px}
+  .pays .row b{font-family:Sora,sans-serif}
+  .pays p{font-size:13px;margin:0}
+  @media(max-width:440px){.exps{grid-template-columns:1fr}}
+  </style>
+  <article class="case flip rv">
+    <div>
+      <div class="cover" aria-hidden="true"><svg viewBox="0 0 520 170">
+        <rect width="520" height="170" fill="#1c1a2a"/>
+        <g transform="translate(40 24)"><rect width="140" height="124" rx="10" fill="#eef2f5"/><path d="M0 114l10 10 10-10 10 10 10-10 10 10 10-10 10 10 10-10 10 10 10-10 10 10 10-10 10 10 10-10v20H0z" fill="#1c1a2a"/><text x="16" y="28" font-family="Sora,sans-serif" font-weight="700" font-size="13" fill="#0e1216">Bazar</text><g fill="#b7c2ca"><rect x="16" y="42" width="60" height="7" rx="3"/><rect x="16" y="57" width="46" height="7" rx="3"/><rect x="100" y="42" width="24" height="7" rx="3"/><rect x="100" y="57" width="24" height="7" rx="3"/></g><text x="16" y="94" font-family="Sora,sans-serif" font-weight="800" font-size="18" fill="#0e1216">৳1,200</text></g>
+        <path class="flow" d="M190 86H246" stroke="#f3d9a4" stroke-width="2" stroke-dasharray="5 7"/>
+        <g fill="none" stroke-width="22"><path d="M310 47a38 38 0 0 1 38 38" stroke="#ff5a4e"/><path d="M348 85a38 38 0 0 1-38 38" stroke="#6fd0bd"/><path d="M310 123a38 38 0 0 1-38-38" stroke="#f3d9a4"/><path d="M272 85a38 38 0 0 1 38-38" stroke="#b9a3ff"/></g>
+        <text x="310" y="91" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="16" fill="#eef2f5">÷ 4</text>
+        <path class="flow" d="M370 86H410" stroke="#f3d9a4" stroke-width="2" stroke-dasharray="5 7"/>
+        <g font-family="Sora,sans-serif" font-weight="700" font-size="13" fill="#eef2f5"><circle cx="430" cy="34" r="9" fill="#ff5a4e"/><text x="448" y="39">৳300</text><circle cx="430" cy="68" r="9" fill="#6fd0bd"/><text x="448" y="73">৳300</text><circle cx="430" cy="102" r="9" fill="#f3d9a4"/><text x="448" y="107">৳300</text><circle cx="430" cy="136" r="9" fill="#b9a3ff"/><text x="448" y="141">৳300</text></g>
+      </svg></div>
+      <div class="tagl"><b>New</b>Mobile app · React Native + TypeScript</div>
+      <h3>SplitBD</h3>
+      <p>An Android and iOS app in English and Bangla for splitting shared costs among friends, trips and messes.</p>
+      <ul>
+        <li>Developed a settle-up algorithm that finds the fewest payments needed to clear a group's debts.</li>
+        <li>Built a mess module with daily meal logs, a live meal rate and month-end closing.</li>
+        <li>Wrote automated tests for the calculations.</li>
+      </ul>
+      <div class="chips"><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span></div>
+    </div>
+    <div class="demo">
+      <div class="dh"><div><b>Settle up a trip</b><br><small>Tap costs on or off. Each splits four ways.</small></div><span class="try">Try it</span></div>
+      <div class="exps" id="sbx"></div>
+      <div class="bals" id="sbb"></div>
+      <div class="pays" aria-live="polite"><h4 id="sbh"></h4><div id="sbp"></div></div>
+    </div>
+  </article>
+
+  <style>
+  .ofp{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+  .ofv{display:flex;gap:12px;align-items:center;margin-top:12px;min-height:66px}
+  .ofv b{flex:none;font:800 15px Sora,sans-serif;border-radius:10px;padding:8px 12px;background:var(--green);color:#0e1216}
+  .ofv b.off{background:var(--coral);color:#1a0c0a}
+  .ofv span{font-size:13.5px;color:var(--mute)}
+  </style>
+  <article class="case rv">
+    <div>
+      <div class="cover" aria-hidden="true"><svg viewBox="0 0 520 170">
+        <rect width="520" height="170" fill="#123026"/>
+        <g fill="#173b2f"><rect x="65" width="65" height="170"/><rect x="195" width="65" height="170"/><rect x="325" width="65" height="170"/><rect x="455" width="65" height="170"/></g>
+        <g fill="none" stroke="#ffffff55" stroke-width="2"><path d="M0 14h500v142H0"/><path d="M500 40h-80v90h80M500 62h-34v46h34"/><path d="M420 68a22 22 0 0 0 0 34"/></g>
+        <rect x="320" y="14" width="180" height="142" fill="#ff5a4e22"/><path d="M320 14v142" stroke="#f3d9a4" stroke-width="3" stroke-dasharray="7 6"/>
+        <path class="flow" d="M128 118Q240 40 340 78" fill="none" stroke="#eef2f5" stroke-width="2" stroke-dasharray="5 7"/>
+        <circle cx="112" cy="120" r="11" fill="#6fd0bd"/><circle cx="130" cy="124" r="5" fill="#eef2f5"/><circle cx="352" cy="82" r="11" fill="#6fd0bd"/>
+        <circle cx="308" cy="50" r="11" fill="#b9a3ff"/><circle cx="286" cy="122" r="11" fill="#b9a3ff"/><circle cx="484" cy="85" r="11" fill="#f3a46a"/>
+        <g transform="translate(34 26)"><path d="M0 0v62" stroke="#eef2f5" stroke-width="4" stroke-linecap="round"/><path d="M2 0h44v32H2z" fill="#f3d9a4"/><path d="M2 0h22v16H2zM24 16h22v16H24z" fill="#ff5a4e"/></g>
+      </svg></div>
+      <div class="tagl"><b>New</b>Web app · JavaScript + Supabase</div>
+      <h3>Offside</h3>
+      <p>An installable web app that explains football's rules in English and Bangla, and works offline.</p>
+      <ul>
+        <li>Built an offside quiz and a World Cup team-building game with simulated matches.</li>
+        <li>Designed the Supabase database with row-level security and optional user accounts.</li>
+        <li>Quiz answers sync after a lost connection.</li>
+      </ul>
+      <div class="chips"><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span></div>
+      <div class="links2"><a href="https://munim456.github.io/offside/">Open the app →</a><a href="https://github.com/munim456/offside">View code on GitHub →</a></div>
+    </div>
+    <div class="demo">
+      <div class="dh"><div><b>Is the attacker offside?</b><br><small>Move the players and see</small></div><span class="try">Try it</span></div>
+      <svg class="ofp" id="ofp" viewBox="0 0 400 210" role="img" aria-label="Football pitch with an attacker, two defenders and a goalkeeper">
+        <rect width="400" height="210" fill="#123026"/>
+        <g fill="none" stroke="#ffffff55" stroke-width="2"><path d="M10 12h370v186H10z"/><path d="M100 12v186"/><path d="M100 73a32 32 0 0 1 0 64M100 73a32 32 0 0 0 0 64"/><path d="M380 50h-62v110h62M380 78h-26v54h26"/></g>
+        <rect id="ofz" y="12" height="186" fill="#ff5a4e22"/>
+        <path id="ofl" d="M0 12v186" stroke="#f3d9a4" stroke-width="2.5" stroke-dasharray="6 5"/>
+        <circle cx="40" cy="164" r="9" fill="#6fd0bd"/><circle cx="54" cy="168" r="4.5" fill="#eef2f5"/>
+        <circle cx="368" cy="105" r="9" fill="#f3a46a"/>
+        <circle id="ofd2" cy="158" r="9" fill="#b9a3ff"/><circle id="ofd" cy="52" r="9" fill="#b9a3ff"/>
+        <circle id="ofa" cy="105" r="9" fill="#6fd0bd" stroke="#eef2f5" stroke-width="2"/>
+      </svg>
+      <div class="ofv" aria-live="polite"><b id="ofr"></b><span id="oft"></span></div>
+      <div class="ctl">
+        <div><label for="ofas">Attacker (teal)</label><input id="ofas" type="range" min="70" max="340" step="10" value="270"></div>
+        <div><label for="ofds">Defenders (purple)</label><input id="ofds" type="range" min="150" max="330" step="10" value="240"></div>
+      </div>
+    </div>
+  </article>
+
+  <style>
   .twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .twin .case{display:block}
   .rb{background:linear-gradient(180deg,#1b2a30,#141c21);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:16px}
@@ -662,9 +758,9 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
   };
   const groups=[
     ["Languages","code","#ff5a4e",["Python","Java","TypeScript","JavaScript","SQL","HTML & CSS","C++"]],
-    ["Web & backend","web","#f3d9a4",["React 18","Django","Vite","Tailwind CSS","Radix UI","React Router","Responsive design"]],
+    ["Web & backend","web","#f3d9a4",["React 18","React Native","Django","Vite","Tailwind CSS","Radix UI","React Router","Responsive design"]],
     ["IoT & embedded","chip","#6fd0bd",["ESP32","Arduino","AD8232 sensor","MQTT","Ubidots"]],
-    ["Data & AI","db","#b9a3ff",["Database design","SQL queries","PostgreSQL","Redis","AI model integration","Machine learning basics"]],
+    ["Data & AI","db","#b9a3ff",["Database design","SQL queries","PostgreSQL","Supabase","Redis","AI model integration","Machine learning basics"]],
     ["Systems & tools","term","#6be3a0",["Linux (Ubuntu)","Command line","Git & GitHub","Docker","GitHub Actions (CI)","Draw.io: ER & UML","Trello"]],
     ["Ways of working","team","#9aa8b4",["System analysis","Automated testing","Project management","Technical writing","Team leadership"]]
   ];
@@ -673,11 +769,13 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
     poly:["TypeScript","JavaScript","HTML & CSS","React 18","Vite","Tailwind CSS","Radix UI","React Router","Responsive design","Git & GitHub","System analysis"],
     ecg:["C++","ESP32","Arduino","AD8232 sensor","MQTT","Ubidots","Git & GitHub"],
     cgmp:["HTML & CSS","Responsive design","Project management"],
+    splitbd:["TypeScript","React Native","Supabase","PostgreSQL","SQL queries","Database design","Automated testing","Git & GitHub"],
+    offside:["JavaScript","HTML & CSS","Supabase","PostgreSQL","SQL queries","Database design","Responsive design","Automated testing","Git & GitHub"],
     robot:["C++","HTML & CSS","ESP32","Arduino"]
   };
   const sg=document.getElementById('sg'),sf=document.getElementById('sf');
   sg.innerHTML=groups.map(([t,ic,col,s])=>`<div class="rv"><div class="hd"><i style="background:${col}"><svg viewBox="0 0 24 24" fill="none" stroke="#1a0c0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${IC[ic]}</svg></i><h3>${t}</h3></div><div class="chips">${s.map(x=>`<span class="chip" data-s="${x}">${x}</span>`).join('')}</div></div>`).join('');
-  sf.insertAdjacentHTML('beforeend',[["all","All skills"],["clinicq","ClinicQ"],["poly","PolyMatch"],["ecg","ECG machine"],["cgmp","Medical website"],["robot","Robot"]].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join(''));
+  sf.insertAdjacentHTML('beforeend',[["all","All skills"],["clinicq","ClinicQ"],["poly","PolyMatch"],["ecg","ECG machine"],["splitbd","SplitBD"],["offside","Offside"],["cgmp","Medical website"],["robot","Robot"]].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join(''));
   sf.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
     sf.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -780,6 +878,8 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13px;display:flex;
     ['clinicq','ClinicQ','Clinic appointment and live queue system · Python, Django, PostgreSQL, Redis, Docker','https://github.com/Arafat77-alt/ClinicQ'],
     ['polymatch','PolyMatch Connect','B2B marketplace for Bangladesh’s textile supply chain · React, TypeScript, Vite','https://github.com/munim456/PolyConnect'],
     ['ecg','IoT ECG machine','ESP32 + AD8232 streaming heart signals over MQTT to Ubidots','https://github.com/munim456/ECG_Machine'],
+    ['splitbd','SplitBD','Expense splitting and mess management app · React Native (Expo), TypeScript, Supabase',''],
+    ['offside','Offside','Football rules web app in English and Bangla · JavaScript, HTML, CSS, Supabase','https://munim456.github.io/offside/'],
     ['cgmp','Cringila General Medical Practice','Full website for a medical practice in Australia, with online booking','https://cgmp.com.au'],
     ['robot','Delivery robot','ESP32 delivery robot driven by Bangla voice commands','']
   ];
@@ -824,7 +924,7 @@ based   Dhaka, Bangladesh`,
   const pal=document.getElementById('pal'),pq=document.getElementById('pq'),pl=document.getElementById('pl');
   const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
   const ACT=[
-    ['Selected work','Section',go('work')],['ClinicQ live queue demo','Project',()=>document.getElementById('qnow').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],['PolyMatch Connect demo','Project',go('work')],['IoT ECG machine demo','Project',()=>document.getElementById('mon').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],
+    ['Selected work','Section',go('work')],['ClinicQ live queue demo','Project',()=>document.getElementById('qnow').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],['PolyMatch Connect demo','Project',go('work')],['IoT ECG machine demo','Project',()=>document.getElementById('mon').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],['SplitBD settle-up demo','Project',()=>document.getElementById('sbb').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],['Offside demo','Project',()=>document.getElementById('ofp').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})],
     ['At a glance','Section',go('glance')],['Skills & toolkit','Section',go('skills')],['Leadership & education','Section',go('journey')],
     ['Terminal','Section',()=>{go('terminal')();setTimeout(()=>ti.focus({preventScroll:true}),500)}],['Contact','Section',go('contact')],
     ['Copy email address','Action',async()=>{try{await navigator.clipboard.writeText(EMAIL)}catch(e){}}],
@@ -859,6 +959,46 @@ based   Dhaka, Bangladesh`,
   qrender();
   document.getElementById('qin').addEventListener('click',()=>{if(waiting.length>=6){qmsg.textContent='Queue is full for this demo. Call the next patient.';return}const t='A-'+String(qn++).padStart(2,'0');waiting.push(t);qrender();qmsg.textContent=`${t} checked in. Estimated wait ~${waiting.length*8} min.`});
   document.getElementById('qnext').addEventListener('click',()=>{if(!waiting.length){qmsg.textContent='No patients waiting. Check someone in first.';return}const t=waiting.shift();qnow.textContent=t;qnow.classList.add('pop');setTimeout(()=>qnow.classList.remove('pop'),250);qrender();qmsg.textContent=`Calling ${t} to Room 3. The public display updates for everyone.`});
+
+  // SplitBD settle-up demo: fewest payments for a group of four
+  const SP=['Rafi','Nadia','Tanvir','Mitu'],SX=[['Bus',0,1200],['Hotel',1,3200],['Dinner',2,1600],['Boat ride',3,1000]],son=[true,true,true,true];
+  const taka=v=>'৳'+v.toLocaleString('en-US');
+  const sbx=document.getElementById('sbx'),sbb=document.getElementById('sbb'),sbh=document.getElementById('sbh'),sbp=document.getElementById('sbp');
+  sbx.innerHTML=SX.map(([n,p,a],i)=>`<button type="button" data-i="${i}" aria-pressed="true"><span><b>${n}</b><small>${SP[p]} paid</small></span><em>${taka(a)}</em></button>`).join('');
+  const greedy=g=>{
+    const d=g.filter(x=>x[1]<0).map(x=>[x[0],-x[1]]).sort((a,b)=>b[1]-a[1]),c=g.filter(x=>x[1]>0).map(x=>[...x]).sort((a,b)=>b[1]-a[1]),out=[];
+    while(d.length&&c.length){const m=Math.min(d[0][1],c[0][1]);out.push([d[0][0],c[0][0],m]);d[0][1]-=m;c[0][1]-=m;if(!d[0][1])d.shift();if(!c[0][1])c.shift()}
+    return out;
+  };
+  // People whose balances cancel out settle among themselves, which saves a payment
+  const settle=g=>{
+    for(let m=1;m<(1<<g.length)-1;m++){const a=g.filter((_,i)=>m>>i&1);if(a.reduce((s,x)=>s+x[1],0)===0)return[...settle(a),...settle(g.filter((_,i)=>!(m>>i&1)))]}
+    return greedy(g);
+  };
+  function split(){
+    const bal=[0,0,0,0],paid=[0,0,0,0];
+    SX.forEach(([,p,a],i)=>{if(son[i]){paid[p]+=a;bal[p]+=a;bal.forEach((_,k)=>bal[k]-=a/4)}});
+    let plain=0;for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(paid[i]!==paid[j])plain++;
+    const pay=settle(bal.map((v,i)=>[i,v]).filter(x=>x[1]));
+    sbb.innerHTML=bal.map((v,i)=>`<div>${SP[i]}<b style="color:var(--${v>0?'green':v<0?'coral':'mute'})">${v>0?'+':v<0?'−':''}${taka(Math.abs(v))}</b></div>`).join('');
+    sbh.textContent=pay.length?`${pay.length} payment${pay.length>1?'s':''} instead of ${plain}`:'All settled';
+    if(pay.length===plain&&plain)sbh.textContent=`${plain} payment${plain>1?'s':''} to settle up`;
+    sbp.innerHTML=pay.map(([f,t,a])=>`<div class="row"><span>${SP[f]} pays ${SP[t]}</span><b>${taka(a)}</b></div>`).join('')||'<p>Add a cost to see who pays whom.</p>';
+  }
+  sbx.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;son[i]=!son[i];b.setAttribute('aria-pressed',son[i]);split()});
+  split();
+
+  // Offside demo: ahead of the second-last opponent, in the opponents' half, when the ball is played
+  const ofas=document.getElementById('ofas'),ofds=document.getElementById('ofds'),ofr=document.getElementById('ofr'),oft=document.getElementById('oft');
+  function offside(){
+    const a=+ofas.value,d=+ofds.value,own=a<=100,isOff=!own&&a>d;
+    const set=(id,k,v)=>document.getElementById(id).setAttribute(k,v);
+    set('ofa','cx',a);set('ofd','cx',d);set('ofd2','cx',d-26);set('ofl','d',`M${d} 12v186`);set('ofz','x',d);set('ofz','width',380-d);
+    ofr.textContent=isOff?'Offside':'Onside';ofr.classList.toggle('off',isOff);
+    oft.textContent=isOff?'The attacker is past the second-last opponent. If they play the ball, it is an offence.':own?'A player in their own half cannot be offside.':a===d?'Level with the second-last opponent is onside.':'The second-last opponent is still closer to the goal line. The goalkeeper is the last one.';
+  }
+  [ofas,ofds].forEach(e=>e.addEventListener('input',offside));
+  offside();
 
   // Robot demo
   const bot=document.getElementById('bot'),bub=document.getElementById('bub'),got=document.getElementById('got');
