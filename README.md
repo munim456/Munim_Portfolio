@@ -6,23 +6,20 @@ I'm a Computer Science & Engineering student at Independent University, Banglade
 
 ## What's on the site
 
-- **About me:** education, skills and experience.
-- **Projects**, each with an interactive demo you can try in the browser:
-  - **ClinicQ:** a live queue demo where you check in patients and call the next one.
-  - **PolyMatch Connect:** sliders that show how the supplier-matching score changes.
-  - **IoT ECG Monitor:** a simulated ECG signal with leads-off detection.
+- **Timeline:** education, certification and freelance work on one scale from 2019 to 2027.
+- **Experience:** the website I built for Cringila General Medical Practice in Australia.
+- **Projects**, each with a small demo you can try in the browser:
+  - **ClinicQ:** check patients in and call the next one.
+  - **PolyConnect:** agree on a price, then follow an order through its stages.
   - **SplitBD:** add trip costs and see the fewest payments that settle the group.
   - **Offside:** move the players to see when the attacker is offside.
-  - **Bangla Voice Delivery Robot:** an animated robot demo.
-- **Skills filter:** filter skills by project.
-- **Terminal:** type commands such as `open clinicq`.
-- **Command menu:** press **Ctrl + K** to jump anywhere.
-- An illustrated hero section and a responsive design for phone and laptop.
+  - **Delivery Robot:** drive the robot with its Bangla commands.
+- **Skills, education, certification and leadership.**
 
 ## Tech
 
 - A single `index.html` file with plain HTML, CSS and JavaScript. It needs no framework and no build step.
-- Inline SVG graphics and CSS animations.
+- Inline SVG graphics and system fonts, so nothing loads from other sites.
 - Hosted free on **GitHub Pages** from the `main` branch.
 
 ## Run locally
