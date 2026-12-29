@@ -14,7 +14,6 @@ I'm a Computer Science & Engineering student at Independent University, Banglade
   - **Offside:** move the players to see when the attacker is offside.
   - **Bangla Voice Delivery Robot:** an animated robot demo.
   - **IoT ECG Monitor:** a simulated ECG signal with leads-off detection.
-  - **PolyConnect:** agree on a price, then follow an order through its stages.
   - **PolyMatch Connect:** sliders that show how the supplier-matching score changes.
 - **Skills filter:** filter skills by project.
 - **Terminal:** type commands such as `open clinicq`.
